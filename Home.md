@@ -1,5 +1,5 @@
 # E-Commerce Microservices Plattform
-## Team: Jack, Liam 
+## Team: Jack, Liam und Martin
 ### Projektübersicht
 Dieses Projekt implementiert eine moderne E-Commerce-Plattform basierend auf einer Microservices-Architektur. Das System ist darauf ausgelegt, grundlegende Shopping-Funktionalitäten bereitzustellen und dabei die wichtigsten Microservices-Patterns und Best Practices zu demonstrieren.
 
